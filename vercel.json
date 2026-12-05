@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "pnpm build",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/((?!assets/|images/|mockServiceWorker\\.js|robots\\.txt|favicon|apple-touch-icon\\.png|icon-|og-image\\.png|site\\.webmanifest).*)", "destination": "/index.html" }],
+  "rewrites": [{ "source": "/((?!assets/|images/|mockServiceWorker\\.js|robots\\.txt|favicon|apple-touch-icon\\.png|icon-|og-image\\.jpg|site\\.webmanifest).*)", "destination": "/index.html" }],
   "headers": [
     { "source": "/mockServiceWorker.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }, { "key": "Service-Worker-Allowed", "value": "/" }] },
     { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
