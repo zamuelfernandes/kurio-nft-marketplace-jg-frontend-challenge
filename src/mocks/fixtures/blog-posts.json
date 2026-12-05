@@ -1,0 +1,42 @@
+[
+  {
+    "id": "como-funciona-a-propriedade-de-nfts",
+    "title": "Como funciona a propriedade de NFTs",
+    "excerpt": "Aprenda a colecionar, negociar e verificar ativos digitais.",
+    "publishedAt": "2026-09-12",
+    "readingMinutes": 6,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "href": null
+  },
+  {
+    "id": "10-artistas-digitais-para-acompanhar",
+    "title": "10 artistas digitais para acompanhar",
+    "excerpt": "Conheça criadores que moldam a cultura digital.",
+    "publishedAt": "2026-09-13",
+    "readingMinutes": 2,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "href": null
+  },
+  {
+    "id": "raridade-atributos-e-procedencia",
+    "title": "Raridade, atributos e procedência",
+    "excerpt": "Entenda raridade, procedência, direitos autorais e utilidade.",
+    "publishedAt": "2026-09-15",
+    "readingMinutes": 3,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "href": null
+  },
+  {
+    "id": "como-proteger-sua-carteira",
+    "title": "Como proteger sua carteira",
+    "excerpt": "Proteja sua carteira, seus ativos e sua identidade.",
+    "publishedAt": "2026-09-15",
+    "readingMinutes": 2,
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "href": null
+  }
+]

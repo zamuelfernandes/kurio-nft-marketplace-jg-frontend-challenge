@@ -1,0 +1,62 @@
+[
+  {
+    "id": "wal_nova_main",
+    "userId": "usr_nova",
+    "slot": "primary",
+    "displayName": "Nova Sato",
+    "alias": "Principal",
+    "profileName": "nova",
+    "provider": "metamask",
+    "network": "ethereum",
+    "address": "0xA91F05d74329810fce19ba9bd35a7a3789d7E82C",
+    "ensName": "nova.kurio",
+    "secondaryAddressOrEns": null,
+    "referralCode": "KURIO-NOVA",
+    "email": "nova@kurio.test"
+  },
+  {
+    "id": "wal_nova_reserve",
+    "userId": "usr_nova",
+    "slot": "secondary",
+    "displayName": "Nova Sato",
+    "alias": "Reserva",
+    "profileName": "nova",
+    "provider": "walletconnect",
+    "network": "polygon",
+    "address": "0xb274b15cc3c05389743ed8b9eaff99f4402e53e0",
+    "ensName": "nova.kurio",
+    "secondaryAddressOrEns": "nova.kurio.eth",
+    "referralCode": "KURIO-NOVA",
+    "email": "nova@kurio.test"
+  },
+  {
+    "id": "wal_theo_main",
+    "userId": "usr_theo",
+    "slot": "primary",
+    "displayName": "Theo Ramos",
+    "alias": "Carteira do Theo",
+    "profileName": "theo",
+    "provider": "coinbase",
+    "network": "ethereum",
+    "address": "0x29757c07e5da4e8a3f787ed2edf341aa0d8381cb",
+    "ensName": null,
+    "secondaryAddressOrEns": null,
+    "referralCode": "KURIO-THEO",
+    "email": "theo@kurio.test"
+  },
+  {
+    "id": "wal_curta_main",
+    "userId": "usr_curta",
+    "slot": "primary",
+    "displayName": "Caio Curta",
+    "alias": "Principal",
+    "profileName": "curta",
+    "provider": "metamask",
+    "network": "ethereum",
+    "address": "0x46dce4d171ee5239211d6b6af54fac8a284d0176",
+    "ensName": null,
+    "secondaryAddressOrEns": null,
+    "referralCode": "KURIO-CAIO",
+    "email": "curta@kurio.test"
+  }
+]

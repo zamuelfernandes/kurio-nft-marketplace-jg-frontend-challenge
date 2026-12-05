@@ -1,0 +1,4466 @@
+[
+  {
+    "id": "nft_emerald-ape-042",
+    "slug": "emerald-ape-042",
+    "name": "Emerald Ape #042",
+    "tokenId": "0042",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "digital-art",
+    "network": "ethereum",
+    "priceEth": "1.19",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Emerald Ape #042 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Óculos",
+      "Esmeralda",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.8,
+    "reviewsCount": 19,
+    "contract": {
+      "address": "0x7A420000000000000000000000000000000019E8",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 3
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 37
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-29T17:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 35,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_sage-nomad-009",
+    "slug": "sage-nomad-009",
+    "name": "Sage Nomad #009",
+    "tokenId": "0009",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "digital-art",
+    "network": "ethereum",
+    "priceEth": "1.69",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Sage Nomad #009 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Chapéu bucket",
+      "Moletom",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.6,
+    "reviewsCount": 11,
+    "contract": {
+      "address": "0x4C6Cd59b37dc42c4dcb0a0bad41d2c6c54b80E22",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 9
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 26
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-28T12:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 79,
+    "featured": true,
+    "version": 1
+  },
+  {
+    "id": "nft_neon-vessel-552",
+    "slug": "neon-vessel-552",
+    "name": "Neon Vessel #552",
+    "tokenId": "0552",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "3d-art",
+    "network": "polygon",
+    "priceEth": "1.99",
+    "compareAtPriceEth": "2.29",
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Neon Vessel #552 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Blazer",
+      "Gola alta",
+      "Incomum"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.7,
+    "reviewsCount": 8,
+    "contract": {
+      "address": "0xCAAF88a7dde0c83f5eb20e94f1de7b0708ce2C1F",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 2
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 5
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-25T21:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 50,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_cosmic-bloom-118",
+    "slug": "cosmic-bloom-118",
+    "name": "Cosmic Bloom #118",
+    "tokenId": "0118",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "generative",
+    "network": "ethereum",
+    "priceEth": "1.29",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Cosmic Bloom #118 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Chapéu bucket",
+      "Lilás",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.4,
+    "reviewsCount": 6,
+    "contract": {
+      "address": "0xA7F8d1ad3c7cb6da75c636ba1cb437507ce43799",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 6
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 49
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-24T00:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 72,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_violet-nomad-314",
+    "slug": "violet-nomad-314",
+    "name": "Violet Nomad #314",
+    "tokenId": "0314",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "collectibles",
+    "network": "polygon",
+    "priceEth": "1.39",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Violet Nomad #314 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Moletom",
+      "Violeta",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.5,
+    "reviewsCount": 14,
+    "contract": {
+      "address": "0x6828f4990e2667f80d606128496eef551e8803E9",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 3
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 45
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-22T00:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 84,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_ivory-baron-088",
+    "slug": "ivory-baron-088",
+    "name": "Ivory Baron #088",
+    "tokenId": "0088",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "photography",
+    "network": "ethereum",
+    "priceEth": "1.79",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Ivory Baron #088 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Blazer",
+      "Marfim",
+      "Raro"
+    ],
+    "badges": [],
+    "rating": 4.9,
+    "reviewsCount": 23,
+    "contract": {
+      "address": "0xA521107bccc60e02a8eaf0872676ab2253ab44E8",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 4
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 3
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-19T16:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 76,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_golden-beat-207",
+    "slug": "golden-beat-207",
+    "name": "Golden Beat #207",
+    "tokenId": "0207",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "music",
+    "network": "solana",
+    "priceEth": "0.99",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Golden Beat #207 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Dourado",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.3,
+    "reviewsCount": 9,
+    "contract": {
+      "address": "0x69047a0ea14d5119327430744eefe1bb2eae622D",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 17
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-18T11:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 27,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_golden-signal-160",
+    "slug": "golden-signal-160",
+    "name": "Golden Signal #160",
+    "tokenId": "0160",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "music",
+    "network": "solana",
+    "priceEth": "0.39",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Golden Signal #160 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Sinal",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.2,
+    "reviewsCount": 4,
+    "contract": {
+      "address": "0x7623fd18d8c08502cc0d53c48789f9c246d9B50F",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 9
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 47
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-16T02:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 80,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_golden-frequency-071",
+    "slug": "golden-frequency-071",
+    "name": "Golden Frequency #071",
+    "tokenId": "0071",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "music",
+    "network": "polygon",
+    "priceEth": "0.59",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Golden Frequency #071 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Frequência",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.6,
+    "reviewsCount": 7,
+    "contract": {
+      "address": "0xAA5E9d1d263a77a2ea06186c79e77eaef334DFF1",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 1
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 21
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-14T12:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 60,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_neon-drifter-841",
+    "slug": "neon-drifter-841",
+    "name": "Neon Drifter #841",
+    "tokenId": "0841",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "collectibles",
+    "network": "ethereum",
+    "priceEth": "0.05",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Neon Drifter #841 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Jaqueta",
+      "Corrente",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.9,
+    "reviewsCount": 39,
+    "contract": {
+      "address": "0xBE05291d1e1b447a5a4f6c36a8b4d4bba9113E28",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 6
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 18
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-09-10T13:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 84,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_violet-frequency-386",
+    "slug": "violet-frequency-386",
+    "name": "Violet Frequency #386",
+    "tokenId": "0386",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "generative",
+    "network": "polygon",
+    "priceEth": "0.78",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Violet Frequency #386 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Corrente",
+      "Pingente",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.9,
+    "reviewsCount": 14,
+    "contract": {
+      "address": "0xC8CFc0223313d7e278c98e2022f212e409adA379",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 0
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 29
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-04T03:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 27,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_saffron-signal-178",
+    "slug": "saffron-signal-178",
+    "name": "Saffron Signal #178",
+    "tokenId": "0178",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "utility",
+    "network": "ethereum",
+    "priceEth": "0.15",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Saffron Signal #178 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Pingente",
+      "Brinco",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.1,
+    "reviewsCount": 39,
+    "contract": {
+      "address": "0xB778e41b10666e22bc4db5fb7ef34764b5c8EC4F",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 4
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 11
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-04T05:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 37,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_jade-pilot-817",
+    "slug": "jade-pilot-817",
+    "name": "Jade Pilot #817",
+    "tokenId": "0817",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "utility",
+    "network": "solana",
+    "priceEth": "0.55",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Jade Pilot #817 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Corrente",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.8,
+    "reviewsCount": 0,
+    "contract": {
+      "address": "0x856D400a02c02cc67be01fdc2efb24283abbDE3B",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 7
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 17
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-13T02:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 34,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_crimson-vessel-411",
+    "slug": "crimson-vessel-411",
+    "name": "Crimson Vessel #411",
+    "tokenId": "0411",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "generative",
+    "network": "solana",
+    "priceEth": "0.09",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Crimson Vessel #411 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Óculos",
+      "Blazer",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.8,
+    "reviewsCount": 5,
+    "contract": {
+      "address": "0xB5B8ed585a34b0d39f7c05acf78a6ccf6495C77A",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 7
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 14
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-09-20T06:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 71,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_violet-pilot-043",
+    "slug": "violet-pilot-043",
+    "name": "Violet Pilot #043",
+    "tokenId": "0043",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "3d-art",
+    "network": "solana",
+    "priceEth": "0.13",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Violet Pilot #043 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Jaqueta",
+      "Blazer",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.2,
+    "reviewsCount": 18,
+    "contract": {
+      "address": "0x3B6Eac415a4459a5010641a0b492c59cf88b5330",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 3
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 47
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-24T11:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 11,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_velvet-frequency-590",
+    "slug": "velvet-frequency-590",
+    "name": "Velvet Frequency #590",
+    "tokenId": "0590",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "memberships",
+    "network": "ethereum",
+    "priceEth": "1.21",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Velvet Frequency #590 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Gola alta",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.6,
+    "reviewsCount": 19,
+    "contract": {
+      "address": "0xF1CF6e673c11f7b80a9212b81fc3d6e891ab5235",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 2
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 6
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-11T22:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 44,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_ivory-monarch-380",
+    "slug": "ivory-monarch-380",
+    "name": "Ivory Monarch #380",
+    "tokenId": "0380",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "photography",
+    "network": "solana",
+    "priceEth": "0.33",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Ivory Monarch #380 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Moletom",
+      "Jaqueta",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.7,
+    "reviewsCount": 28,
+    "contract": {
+      "address": "0x365697e31eaf4b2cd8854a85368faadc3332BB3F",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 7
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 3
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-07T01:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 63,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_lunar-bloom-876",
+    "slug": "lunar-bloom-876",
+    "name": "Lunar Bloom #876",
+    "tokenId": "0876",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "gaming",
+    "network": "polygon",
+    "priceEth": "0.49",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Lunar Bloom #876 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Moletom",
+      "Blazer",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.6,
+    "reviewsCount": 5,
+    "contract": {
+      "address": "0xBBF2eeec2cdd1325b812e4a9dbd2ab1b2f7d7D26",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 0
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 40
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-17T15:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 39,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_violet-baron-270",
+    "slug": "violet-baron-270",
+    "name": "Violet Baron #270",
+    "tokenId": "0270",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "generative",
+    "network": "polygon",
+    "priceEth": "0.85",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Violet Baron #270 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Brinco",
+      "Pingente",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.8,
+    "reviewsCount": 33,
+    "contract": {
+      "address": "0x2DB21b74f485057521cc803e1225bdc83490DBEC",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 9
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 7
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-27T05:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 93,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_solar-ape-563",
+    "slug": "solar-ape-563",
+    "name": "Solar Ape #563",
+    "tokenId": "0563",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "3d-art",
+    "network": "ethereum",
+    "priceEth": "0.26",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Solar Ape #563 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Gola alta",
+      "Óculos",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.1,
+    "reviewsCount": 36,
+    "contract": {
+      "address": "0x9CA295bfe011fcec54d08136516ad22acf8a8163",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 5
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 23
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-09T18:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 51,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_lunar-nomad-843",
+    "slug": "lunar-nomad-843",
+    "name": "Lunar Nomad #843",
+    "tokenId": "0843",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "generative",
+    "network": "ethereum",
+    "priceEth": "0.88",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Lunar Nomad #843 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Jaqueta",
+      "Gola alta",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 3.8,
+    "reviewsCount": 12,
+    "contract": {
+      "address": "0xC0A343f764581b72345518ba58e005e8c8ecD61C",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 7
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 15
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-09-04T23:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 10,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_cosmic-ape-464",
+    "slug": "cosmic-ape-464",
+    "name": "Cosmic Ape #464",
+    "tokenId": "0464",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "utility",
+    "network": "solana",
+    "priceEth": "0.32",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Cosmic Ape #464 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Brinco",
+      "Moletom",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.3,
+    "reviewsCount": 8,
+    "contract": {
+      "address": "0x5876b1a7ca86abe06f7b7165e24731c22dec8F74",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 7
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 2
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-07T07:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 93,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_ivory-monarch-735",
+    "slug": "ivory-monarch-735",
+    "name": "Ivory Monarch #735",
+    "tokenId": "0735",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "digital-art",
+    "network": "ethereum",
+    "priceEth": "0.04",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Ivory Monarch #735 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Jaqueta",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.3,
+    "reviewsCount": 11,
+    "contract": {
+      "address": "0xCE6788cb98db6ee406492ec0516ba5124204895A",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 3
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 12
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-17T16:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 52,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_obsidian-monarch-754",
+    "slug": "obsidian-monarch-754",
+    "name": "Obsidian Monarch #754",
+    "tokenId": "0754",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "photography",
+    "network": "polygon",
+    "priceEth": "0.02",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Obsidian Monarch #754 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Corrente",
+      "Óculos",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.4,
+    "reviewsCount": 16,
+    "contract": {
+      "address": "0x0FFA633f685f56d39ec294b1a614f71f43f5D84D",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 3
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 11
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-09-24T00:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 76,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_crimson-sentinel-158",
+    "slug": "crimson-sentinel-158",
+    "name": "Crimson Sentinel #158",
+    "tokenId": "0158",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "generative",
+    "network": "solana",
+    "priceEth": "0.06",
+    "compareAtPriceEth": "0.07",
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Crimson Sentinel #158 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Pingente",
+      "Gola alta",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.8,
+    "reviewsCount": 18,
+    "contract": {
+      "address": "0x4A0Ffd6e7c8577034eb235a66a69dc9950b3E1E3",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 19
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-09T07:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 48,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_crimson-frequency-717",
+    "slug": "crimson-frequency-717",
+    "name": "Crimson Frequency #717",
+    "tokenId": "0717",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "digital-art",
+    "network": "polygon",
+    "priceEth": "0.24",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Crimson Frequency #717 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Brinco",
+      "Jaqueta",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.2,
+    "reviewsCount": 9,
+    "contract": {
+      "address": "0xF85C1eae3c8a7a7c6c1d9964f8d02196dfd4D84F",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 4
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 19
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-05T01:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 12,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_obsidian-drifter-351",
+    "slug": "obsidian-drifter-351",
+    "name": "Obsidian Drifter #351",
+    "tokenId": "0351",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "collectibles",
+    "network": "polygon",
+    "priceEth": "5.07",
+    "compareAtPriceEth": "5.83",
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Obsidian Drifter #351 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Chapéu",
+      "Brinco",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.2,
+    "reviewsCount": 1,
+    "contract": {
+      "address": "0x880Bf6cfb069696623c6274a53ce05d4f072023D",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 28
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-25T08:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 73,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_velvet-nomad-850",
+    "slug": "velvet-nomad-850",
+    "name": "Velvet Nomad #850",
+    "tokenId": "0850",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "utility",
+    "network": "polygon",
+    "priceEth": "0.04",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Velvet Nomad #850 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Corrente",
+      "Óculos",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.5,
+    "reviewsCount": 37,
+    "contract": {
+      "address": "0x8C7F8142fb073ee1e625780306171d4863bf13A8",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 1
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 47
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-01T13:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 99,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_sage-ape-804",
+    "slug": "sage-ape-804",
+    "name": "Sage Ape #804",
+    "tokenId": "0804",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "utility",
+    "network": "polygon",
+    "priceEth": "0.56",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Sage Ape #804 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Blazer",
+      "Gola alta",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 3.8,
+    "reviewsCount": 14,
+    "contract": {
+      "address": "0xD86B730fceea87f5c1f9073065bc03cc2c834D84",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 4
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 8
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-12T01:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 36,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_jade-monarch-865",
+    "slug": "jade-monarch-865",
+    "name": "Jade Monarch #865",
+    "tokenId": "0865",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "gaming",
+    "network": "polygon",
+    "priceEth": "2.75",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Jade Monarch #865 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Brinco",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 3.9,
+    "reviewsCount": 30,
+    "contract": {
+      "address": "0xA4B3af6db0c201cbc28ebead23b029d23a4b2C41",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 4
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-13T11:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 88,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_rustic-sentinel-696",
+    "slug": "rustic-sentinel-696",
+    "name": "Rustic Sentinel #696",
+    "tokenId": "0696",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "generative",
+    "network": "ethereum",
+    "priceEth": "0.03",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Rustic Sentinel #696 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Gola alta",
+      "Jaqueta",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 3.9,
+    "reviewsCount": 16,
+    "contract": {
+      "address": "0xC34122ded989fb1aa1bdf71e8bbb384b44e44947",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 6
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 13
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-11T21:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 51,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_obsidian-frequency-197",
+    "slug": "obsidian-frequency-197",
+    "name": "Obsidian Frequency #197",
+    "tokenId": "0197",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "utility",
+    "network": "polygon",
+    "priceEth": "0.46",
+    "compareAtPriceEth": "0.53",
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Obsidian Frequency #197 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Jaqueta",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 3.8,
+    "reviewsCount": 17,
+    "contract": {
+      "address": "0xEEEDdfc5ca4d8cde59b935240b0a3c8735c8138D",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 0
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 8
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-26T05:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 85,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_crimson-sentinel-407",
+    "slug": "crimson-sentinel-407",
+    "name": "Crimson Sentinel #407",
+    "tokenId": "0407",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "3d-art",
+    "network": "solana",
+    "priceEth": "1.06",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Crimson Sentinel #407 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Brinco",
+      "Óculos",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.5,
+    "reviewsCount": 6,
+    "contract": {
+      "address": "0x5A8Fe3eaa35297d2d437c656c48e1c7bba292B5A",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 6
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 42
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-25T03:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 28,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_lunar-echo-179",
+    "slug": "lunar-echo-179",
+    "name": "Lunar Echo #179",
+    "tokenId": "0179",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "gaming",
+    "network": "polygon",
+    "priceEth": "0.06",
+    "compareAtPriceEth": "0.07",
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Lunar Echo #179 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Blazer",
+      "Óculos",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.5,
+    "reviewsCount": 13,
+    "contract": {
+      "address": "0xABAD4c1078d442bec66344b7a7093ffc1f15F692",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 0
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 31
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-09-02T03:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 48,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_rustic-frequency-472",
+    "slug": "rustic-frequency-472",
+    "name": "Rustic Frequency #472",
+    "tokenId": "0472",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "gaming",
+    "network": "solana",
+    "priceEth": "0.62",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Rustic Frequency #472 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Blazer",
+      "Pingente",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.6,
+    "reviewsCount": 39,
+    "contract": {
+      "address": "0x489190b4bb6089131dcc58121978cf5655baCD55",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 0
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 30
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-09T19:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 70,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_cosmic-bloom-095",
+    "slug": "cosmic-bloom-095",
+    "name": "Cosmic Bloom #095",
+    "tokenId": "0095",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "3d-art",
+    "network": "ethereum",
+    "priceEth": "11.13",
+    "compareAtPriceEth": "12.80",
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Cosmic Bloom #095 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Blazer",
+      "Óculos",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.4,
+    "reviewsCount": 38,
+    "contract": {
+      "address": "0xFBE88a044a3c01ae61f5d23b740f1c8e8c6dEF8A",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 0
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 5
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-09-10T18:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 55,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_sage-baron-133",
+    "slug": "sage-baron-133",
+    "name": "Sage Baron #133",
+    "tokenId": "0133",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "3d-art",
+    "network": "polygon",
+    "priceEth": "1.72",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Sage Baron #133 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Pingente",
+      "Chapéu",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.9,
+    "reviewsCount": 16,
+    "contract": {
+      "address": "0x58444f9ae16e35c95a9c0e7e0a5e7a7775c9D318",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 4
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 50
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-10T18:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 55,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_neon-beat-574",
+    "slug": "neon-beat-574",
+    "name": "Neon Beat #574",
+    "tokenId": "0574",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "utility",
+    "network": "polygon",
+    "priceEth": "5.26",
+    "compareAtPriceEth": "6.05",
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Neon Beat #574 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Moletom",
+      "Brinco",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.7,
+    "reviewsCount": 12,
+    "contract": {
+      "address": "0x118Ec62143ecb8edef006ee27252aaff90d28A05",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 2
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 0
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-08T08:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 97,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_onyx-echo-427",
+    "slug": "onyx-echo-427",
+    "name": "Onyx Echo #427",
+    "tokenId": "0427",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "digital-art",
+    "network": "solana",
+    "priceEth": "1.57",
+    "compareAtPriceEth": "1.81",
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Onyx Echo #427 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Chapéu",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 3.8,
+    "reviewsCount": 30,
+    "contract": {
+      "address": "0xA7EDeb40807ee54946bf9d6e674619b39a192310",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 1
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 31
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-21T06:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 76,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_neon-echo-724",
+    "slug": "neon-echo-724",
+    "name": "Neon Echo #724",
+    "tokenId": "0724",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "gaming",
+    "network": "polygon",
+    "priceEth": "0.33",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Neon Echo #724 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Chapéu",
+      "Brinco",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4,
+    "reviewsCount": 37,
+    "contract": {
+      "address": "0x105A316bb11ba6ea67a0351173cd708bac9d12D4",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 0
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-27T06:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 58,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_velvet-bloom-088",
+    "slug": "velvet-bloom-088",
+    "name": "Velvet Bloom #088",
+    "tokenId": "0088",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "photography",
+    "network": "polygon",
+    "priceEth": "3.00",
+    "compareAtPriceEth": "3.45",
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Velvet Bloom #088 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Moletom",
+      "Pingente",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.7,
+    "reviewsCount": 27,
+    "contract": {
+      "address": "0xB6E56426889c347ee32d1b53698cbf0386f29DED",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 1
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 31
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-26T08:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 52,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_neon-echo-380",
+    "slug": "neon-echo-380",
+    "name": "Neon Echo #380",
+    "tokenId": "0380",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "utility",
+    "network": "solana",
+    "priceEth": "0.35",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Neon Echo #380 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Moletom",
+      "Brinco",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.2,
+    "reviewsCount": 34,
+    "contract": {
+      "address": "0xC86F9df7aca1b99376fe18133606205763403A8A",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 0
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-23T00:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 43,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_golden-sentinel-519",
+    "slug": "golden-sentinel-519",
+    "name": "Golden Sentinel #519",
+    "tokenId": "0519",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "photography",
+    "network": "solana",
+    "priceEth": "0.60",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Golden Sentinel #519 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Corrente",
+      "Blazer",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 3.9,
+    "reviewsCount": 18,
+    "contract": {
+      "address": "0x629D9ffb5a5dc4ba0afa1e83e713513b30c57D3B",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 1
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 7
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-09-10T23:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 15,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_rustic-nomad-875",
+    "slug": "rustic-nomad-875",
+    "name": "Rustic Nomad #875",
+    "tokenId": "0875",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "generative",
+    "network": "ethereum",
+    "priceEth": "0.06",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Rustic Nomad #875 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Brinco",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.3,
+    "reviewsCount": 26,
+    "contract": {
+      "address": "0x0B65e57d544a02df31384ae3ae89abbd636302A0",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 3
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 42
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-19T01:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 79,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_copper-frequency-686",
+    "slug": "copper-frequency-686",
+    "name": "Copper Frequency #686",
+    "tokenId": "0686",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "music",
+    "network": "solana",
+    "priceEth": "0.08",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Copper Frequency #686 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Blazer",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.4,
+    "reviewsCount": 28,
+    "contract": {
+      "address": "0xB87C2c9d9e102670cc4ef9a2f81881993bf13F3E",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 6
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 34
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-25T23:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 95,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_solar-echo-969",
+    "slug": "solar-echo-969",
+    "name": "Solar Echo #969",
+    "tokenId": "0969",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "3d-art",
+    "network": "ethereum",
+    "priceEth": "0.06",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Solar Echo #969 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Pingente",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.7,
+    "reviewsCount": 13,
+    "contract": {
+      "address": "0xC18F6790d83b070d47aadae9683d303b926647FF",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 46
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-03T10:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 50,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_amber-beat-711",
+    "slug": "amber-beat-711",
+    "name": "Amber Beat #711",
+    "tokenId": "0711",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "digital-art",
+    "network": "polygon",
+    "priceEth": "0.75",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Amber Beat #711 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Pingente",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.7,
+    "reviewsCount": 28,
+    "contract": {
+      "address": "0xC5D7dacd5f789bc67d781bbfc1770e1b614bD3F8",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 8
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 26
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-19T03:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 87,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_emerald-drifter-401",
+    "slug": "emerald-drifter-401",
+    "name": "Emerald Drifter #401",
+    "tokenId": "0401",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "gaming",
+    "network": "polygon",
+    "priceEth": "1.04",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Emerald Drifter #401 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Óculos",
+      "Fones",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4,
+    "reviewsCount": 15,
+    "contract": {
+      "address": "0xBABD4d0a168513121d7ab8d908448b3973005875",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 5
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 13
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-09-27T15:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 70,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_onyx-beat-095",
+    "slug": "onyx-beat-095",
+    "name": "Onyx Beat #095",
+    "tokenId": "0095",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "3d-art",
+    "network": "solana",
+    "priceEth": "8.62",
+    "compareAtPriceEth": "9.91",
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Onyx Beat #095 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Moletom",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 5,
+    "reviewsCount": 3,
+    "contract": {
+      "address": "0x3240a6cb7d239c3a486ba76a06d3cc4653fc634F",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 1
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 32
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-03T04:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 40,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_solar-vessel-239",
+    "slug": "solar-vessel-239",
+    "name": "Solar Vessel #239",
+    "tokenId": "0239",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "utility",
+    "network": "polygon",
+    "priceEth": "0.36",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Solar Vessel #239 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Brinco",
+      "Óculos",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.1,
+    "reviewsCount": 40,
+    "contract": {
+      "address": "0xCB822423c7a74fb3558e9af50dfb0564e5b20C1D",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 8
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 0
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-18T21:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 88,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_neon-pilot-434",
+    "slug": "neon-pilot-434",
+    "name": "Neon Pilot #434",
+    "tokenId": "0434",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "photography",
+    "network": "solana",
+    "priceEth": "0.12",
+    "compareAtPriceEth": "0.14",
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Neon Pilot #434 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Brinco",
+      "Blazer",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.3,
+    "reviewsCount": 5,
+    "contract": {
+      "address": "0xE864ef7b130de9c4dfb0e4d2ee97ec4bc35182A2",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 5
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 2
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-04T10:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 80,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_violet-pilot-779",
+    "slug": "violet-pilot-779",
+    "name": "Violet Pilot #779",
+    "tokenId": "0779",
+    "collection": {
+      "id": "nomad-society",
+      "name": "Nomad Society"
+    },
+    "creator": {
+      "id": "iris-calloway",
+      "name": "Iris Calloway"
+    },
+    "category": "photography",
+    "network": "polygon",
+    "priceEth": "9.41",
+    "compareAtPriceEth": null,
+    "imageKey": "gorilla-bucket-hat",
+    "imageAlt": "Gorila grisalho de chapéu bucket verde-oliva e moletom lilás",
+    "gallery": [
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat",
+      "gorilla-bucket-hat"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Nomad Society, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Violet Pilot #779 é uma obra digital 1/50 finalizada à mão da coleção Nomad Society. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Iris Calloway recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Jaqueta",
+      "Chapéu",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.6,
+    "reviewsCount": 29,
+    "contract": {
+      "address": "0x9615d8437a728e262ca7be75ca98dd5f6c994835",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 7
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 23
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-26T14:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 84,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_rustic-sentinel-811",
+    "slug": "rustic-sentinel-811",
+    "name": "Rustic Sentinel #811",
+    "tokenId": "0811",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "photography",
+    "network": "ethereum",
+    "priceEth": "0.03",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Rustic Sentinel #811 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Gola alta",
+      "Moletom",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 3.8,
+    "reviewsCount": 15,
+    "contract": {
+      "address": "0x2F6229cf6264deb9c6818513243bbda4b43c1ECF",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 5
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 43
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-26T22:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 16,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_saffron-sentinel-399",
+    "slug": "saffron-sentinel-399",
+    "name": "Saffron Sentinel #399",
+    "tokenId": "0399",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "memberships",
+    "network": "polygon",
+    "priceEth": "1.61",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Saffron Sentinel #399 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Jaqueta",
+      "Moletom",
+      "Incomum"
+    ],
+    "badges": [],
+    "rating": 4.1,
+    "reviewsCount": 32,
+    "contract": {
+      "address": "0xA4B71714e8307d57638fbf369ffd10adf94fAC1F",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 1
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 18
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-30T12:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 79,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_crimson-bloom-570",
+    "slug": "crimson-bloom-570",
+    "name": "Crimson Bloom #570",
+    "tokenId": "0570",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "digital-art",
+    "network": "ethereum",
+    "priceEth": "8.47",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Crimson Bloom #570 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Óculos",
+      "Jaqueta",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.9,
+    "reviewsCount": 3,
+    "contract": {
+      "address": "0x52B8acdaa0a8ec2f3ef9983c864d0e34deab79F2",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 2
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-26T14:00:00.000Z",
+    "isNewRelease": true,
+    "trendingScore": 55,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_rustic-sentinel-414",
+    "slug": "rustic-sentinel-414",
+    "name": "Rustic Sentinel #414",
+    "tokenId": "0414",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "memberships",
+    "network": "polygon",
+    "priceEth": "0.12",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Rustic Sentinel #414 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Moletom",
+      "Gola alta",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.9,
+    "reviewsCount": 36,
+    "contract": {
+      "address": "0x258F274b6dd38bb64ed55f839ab2444195934632",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 7
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 21
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-02T15:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 90,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_velvet-pilot-462",
+    "slug": "velvet-pilot-462",
+    "name": "Velvet Pilot #462",
+    "tokenId": "0462",
+    "collection": {
+      "id": "ivory-court",
+      "name": "Ivory Court"
+    },
+    "creator": {
+      "id": "mara-lindqvist",
+      "name": "Mara Lindqvist"
+    },
+    "category": "utility",
+    "network": "polygon",
+    "priceEth": "0.13",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Ivory Court, verificado na Polygon, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Velvet Pilot #462 é uma obra digital 1/50 finalizada à mão da coleção Ivory Court. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Mara Lindqvist recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Brinco",
+      "Chapéu",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 5,
+    "reviewsCount": 27,
+    "contract": {
+      "address": "0xC5FFaa33d901f8009094e802130dfccb6f2aC132",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Polygon com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 3
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 44
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-11-04T18:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 19,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_neon-bloom-620",
+    "slug": "neon-bloom-620",
+    "name": "Neon Bloom #620",
+    "tokenId": "0620",
+    "collection": {
+      "id": "kurio-apes",
+      "name": "Kurio Apes"
+    },
+    "creator": {
+      "id": "nova-sato",
+      "name": "Nova Sato"
+    },
+    "category": "music",
+    "network": "solana",
+    "priceEth": "0.18",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-sunglasses",
+    "imageAlt": "Macaco de óculos escuros redondos e jaqueta college verde com pingente de esmeralda",
+    "gallery": [
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses",
+      "ape-sunglasses"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Kurio Apes, verificado na Solana, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Neon Bloom #620 é uma obra digital 1/50 finalizada à mão da coleção Kurio Apes. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Nova Sato recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Brinco",
+      "Raro"
+    ],
+    "badges": [
+      "rare"
+    ],
+    "rating": 4.2,
+    "reviewsCount": 6,
+    "contract": {
+      "address": "0xA33E4a4eb6055acebe63b82dd1fab9f590a51DEF",
+      "standard": "Metaplex",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Solana com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 6
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 35
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-21T12:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 72,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_onyx-nomad-746",
+    "slug": "onyx-nomad-746",
+    "name": "Onyx Nomad #746",
+    "tokenId": "0746",
+    "collection": {
+      "id": "neon-vessels",
+      "name": "Neon Vessels"
+    },
+    "creator": {
+      "id": "duda-ferraz",
+      "name": "Duda Ferraz"
+    },
+    "category": "utility",
+    "network": "ethereum",
+    "priceEth": "0.61",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-blazer",
+    "imageAlt": "Macaco de pelagem escura com blazer bege e gola alta verde-escura",
+    "gallery": [
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer",
+      "ape-blazer"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Neon Vessels, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Onyx Nomad #746 é uma obra digital 1/50 finalizada à mão da coleção Neon Vessels. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Duda Ferraz recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Óculos",
+      "Blazer",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.3,
+    "reviewsCount": 34,
+    "contract": {
+      "address": "0xFAA1fb20f0ed222a39c1dfcf616cbcd91ec7F5D4",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 1
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 10
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 15
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-10-31T03:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 19,
+    "featured": false,
+    "version": 1
+  },
+  {
+    "id": "nft_emerald-monarch-118",
+    "slug": "emerald-monarch-118",
+    "name": "Emerald Monarch #118",
+    "tokenId": "0118",
+    "collection": {
+      "id": "golden-frequencies",
+      "name": "Golden Frequencies"
+    },
+    "creator": {
+      "id": "kenji-okafor",
+      "name": "Kenji Okafor"
+    },
+    "category": "utility",
+    "network": "ethereum",
+    "priceEth": "1.75",
+    "compareAtPriceEth": null,
+    "imageKey": "ape-headphones",
+    "imageAlt": "Macaco de pelagem dourada com fones de ouvido verdes e jaqueta creme",
+    "gallery": [
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones",
+      "ape-headphones"
+    ],
+    "summary": "Um colecionável digital finalizado à mão da coleção Golden Frequencies, verificado na Ethereum, com arte desbloqueável e acesso para colecionadores.",
+    "description": "Emerald Monarch #118 é uma obra digital 1/50 finalizada à mão da coleção Golden Frequencies. Cada atributo fica armazenado nos metadados do token e verificado na Ethereum. A obra explora identidade, movimento e luz em um mundo digital sem fronteiras.\n\nA propriedade inclui a arte em alta resolução, lançamentos exclusivos para colecionadores e um registro permanente de procedência registrada na rede. Kenji Okafor recebe 5% de direitos autorais nas vendas secundárias, apoiando novos trabalhos e lançamentos da comunidade.",
+    "attributes": [
+      "Fones",
+      "Comum"
+    ],
+    "badges": [],
+    "rating": 4.1,
+    "reviewsCount": 10,
+    "contract": {
+      "address": "0xE29B6a028b90af8ed355452045e3f69ab5be5783",
+      "standard": "ERC-721",
+      "verified": true
+    },
+    "royaltyPct": 5,
+    "mintedOn": "Cunhado na Ethereum com procedência imutável e metadados armazenados no IPFS.",
+    "editions": [
+      {
+        "id": "1-1",
+        "label": "1/1",
+        "supply": 1,
+        "available": 0
+      },
+      {
+        "id": "1-10",
+        "label": "1/10",
+        "supply": 10,
+        "available": 0
+      },
+      {
+        "id": "1-50",
+        "label": "1/50",
+        "supply": 50,
+        "available": 0
+      },
+      {
+        "id": "open",
+        "label": "ABERTA",
+        "supply": null,
+        "available": 20
+      }
+    ],
+    "listedAt": "2026-08-29T22:00:00.000Z",
+    "isNewRelease": false,
+    "trendingScore": 92,
+    "featured": false,
+    "version": 1
+  }
+]

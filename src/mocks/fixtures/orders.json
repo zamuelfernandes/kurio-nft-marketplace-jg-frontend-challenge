@@ -1,0 +1,52 @@
+[
+  {
+    "id": "ord_0001",
+    "userId": "usr_nova",
+    "idempotencyKey": "seed-order-0001",
+    "status": "confirmed",
+    "network": "ethereum",
+    "walletId": "wal_nova_main",
+    "walletProvider": "metamask",
+    "lines": [
+      {
+        "nftId": "nft_emerald-ape-042",
+        "name": "Emerald Ape #042",
+        "tokenId": "0042",
+        "imageKey": "ape-sunglasses",
+        "editionId": "1-50",
+        "quantity": 2,
+        "unitPriceEth": "1.19",
+        "lineTotalEth": "2.38"
+      },
+      {
+        "nftId": "nft_violet-nomad-314",
+        "name": "Violet Nomad #314",
+        "tokenId": "0314",
+        "imageKey": "gorilla-bucket-hat",
+        "editionId": "1-10",
+        "quantity": 6,
+        "unitPriceEth": "1.39",
+        "lineTotalEth": "8.34"
+      },
+      {
+        "nftId": "nft_ivory-baron-088",
+        "name": "Ivory Baron #088",
+        "tokenId": "0088",
+        "imageKey": "ape-blazer",
+        "editionId": "1-10",
+        "quantity": 9,
+        "unitPriceEth": "1.79",
+        "lineTotalEth": "16.11"
+      }
+    ],
+    "subtotalEth": "26.83",
+    "discountEth": "0.00",
+    "couponCode": null,
+    "networkFeeEth": "0.016",
+    "totalEth": "26.846",
+    "txHash": "0xA91Fce9d3ce6b046a314b00c2ae0ab8c61ca62dd83f1d1d25cd6c9ecf4d8E82C",
+    "createdAt": "2026-07-29T14:32:00Z",
+    "confirmedAt": "2026-07-29T14:32:41Z",
+    "version": 3
+  }
+]

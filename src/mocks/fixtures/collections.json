@@ -1,0 +1,27 @@
+[
+  {
+    "id": "kurio-apes",
+    "name": "Kurio Apes",
+    "creatorId": "nova-sato"
+  },
+  {
+    "id": "nomad-society",
+    "name": "Nomad Society",
+    "creatorId": "iris-calloway"
+  },
+  {
+    "id": "golden-frequencies",
+    "name": "Golden Frequencies",
+    "creatorId": "kenji-okafor"
+  },
+  {
+    "id": "ivory-court",
+    "name": "Ivory Court",
+    "creatorId": "mara-lindqvist"
+  },
+  {
+    "id": "neon-vessels",
+    "name": "Neon Vessels",
+    "creatorId": "duda-ferraz"
+  }
+]

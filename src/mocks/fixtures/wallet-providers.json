@@ -1,0 +1,31 @@
+[
+  {
+    "id": "metamask",
+    "label": "MetaMask",
+    "mark": "M",
+    "networks": [
+      "ethereum",
+      "polygon"
+    ]
+  },
+  {
+    "id": "walletconnect",
+    "label": "WalletConnect",
+    "mark": "W",
+    "networks": [
+      "ethereum",
+      "polygon",
+      "solana"
+    ]
+  },
+  {
+    "id": "coinbase",
+    "label": "Coinbase Wallet",
+    "mark": "C",
+    "networks": [
+      "ethereum",
+      "polygon",
+      "solana"
+    ]
+  }
+]

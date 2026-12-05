@@ -1,0 +1,38 @@
+[
+  {
+    "id": "digital-art",
+    "label": "Arte digital"
+  },
+  {
+    "id": "photography",
+    "label": "Fotografia"
+  },
+  {
+    "id": "music",
+    "label": "Música"
+  },
+  {
+    "id": "3d-art",
+    "label": "Arte 3D"
+  },
+  {
+    "id": "collectibles",
+    "label": "Colecionáveis"
+  },
+  {
+    "id": "generative",
+    "label": "Generativa"
+  },
+  {
+    "id": "gaming",
+    "label": "Jogos"
+  },
+  {
+    "id": "memberships",
+    "label": "Assinaturas"
+  },
+  {
+    "id": "utility",
+    "label": "Utilidade"
+  }
+]

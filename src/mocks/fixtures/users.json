@@ -1,0 +1,54 @@
+[
+  {
+    "id": "usr_nova",
+    "displayName": "Nova Sato",
+    "username": "nova",
+    "email": "nova@kurio.test",
+    "ensName": "nova.kurio",
+    "walletAlias": "Principal",
+    "avatarUrl": null,
+    "sessionTtlSeconds": 1800,
+    "passwordSalt": "bd673dc17eb72e5c",
+    "passwordHash": "1a058bd0ebe38b98babaa59427bd97ba67bd24bc7c02cad4474191b322b40f32",
+    "createdAt": "2026-05-14T12:00:00.000Z"
+  },
+  {
+    "id": "usr_theo",
+    "displayName": "Theo Ramos",
+    "username": "theo",
+    "email": "theo@kurio.test",
+    "ensName": null,
+    "walletAlias": "Carteira do Theo",
+    "avatarUrl": null,
+    "sessionTtlSeconds": 1800,
+    "passwordSalt": "a72722146569a1b3",
+    "passwordHash": "30327caf84d01213a99910801456932d74dc1a698fdae42d167865e38c3ecb49",
+    "createdAt": "2026-05-14T12:00:00.000Z"
+  },
+  {
+    "id": "usr_lia",
+    "displayName": "Lia Moreira",
+    "username": "lia",
+    "email": "lia@kurio.test",
+    "ensName": null,
+    "walletAlias": "",
+    "avatarUrl": null,
+    "sessionTtlSeconds": 1800,
+    "passwordSalt": "b560bdf8303c7b96",
+    "passwordHash": "7944792aef65876190902ef2701cfedd408ef41a519723c58877367b89471521",
+    "createdAt": "2026-05-14T12:00:00.000Z"
+  },
+  {
+    "id": "usr_curta",
+    "displayName": "Caio Curta",
+    "username": "curta",
+    "email": "curta@kurio.test",
+    "ensName": null,
+    "walletAlias": "Principal",
+    "avatarUrl": null,
+    "sessionTtlSeconds": 60,
+    "passwordSalt": "126e81ce496af2a2",
+    "passwordHash": "b1947fe1b2143e9586377bf873c2de5e340a6e73aae34a2ab3dbfd9631294c8a",
+    "createdAt": "2026-05-14T12:00:00.000Z"
+  }
+]

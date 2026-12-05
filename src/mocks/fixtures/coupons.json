@@ -1,0 +1,26 @@
+[
+  {
+    "code": "KURIO10",
+    "kind": "percent",
+    "value": "10",
+    "minSubtotalEth": null,
+    "expiresAt": "2027-12-31T23:59:59Z",
+    "label": "Desconto do lançamento"
+  },
+  {
+    "code": "GENESIS",
+    "kind": "fixed",
+    "value": "0.05",
+    "minSubtotalEth": "1.00",
+    "expiresAt": "2027-12-31T23:59:59Z",
+    "label": "Desconto do lançamento"
+  },
+  {
+    "code": "BLACKFRIDAY25",
+    "kind": "percent",
+    "value": "25",
+    "minSubtotalEth": null,
+    "expiresAt": "2025-11-30T23:59:59Z",
+    "label": "Black Friday 2025"
+  }
+]

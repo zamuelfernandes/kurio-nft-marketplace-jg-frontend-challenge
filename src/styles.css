@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/*
+ * Tokens do Figma (coleção "Design Tokens") → utilitários Tailwind (bg-primary, text-accent, border-border...).
+ * Escala de raios/tipografia NORMALIZADA (decisão C5): padrões reutilizáveis acima de fidelidade de 1px.
+ */
+@theme {
+  --font-mono: "Roboto Mono Variable", ui-monospace, monospace;
+  --font-sans: var(--font-mono);
+
+  --color-ink: #140d0a;
+  --color-ink-deep: #0e0907;
+  --color-ink-soft: #1c110c;
+  --color-surface: #241612;
+  --color-surface-raised: #2f1d15;
+  --color-surface-dark: #38220f;
+  --color-border: #3f2319;
+  --color-border-soft: #55321f;
+  --color-primary: #d28a4c;
+  --color-primary-light: #dd9a5f;
+  --color-primary-dark: #c47b3e;
+  --color-amber: #e3a44e;
+  --color-foreground: #f5f1eb;
+  --color-secondary: #cfb28c; /* text-secondary do Figma */
+  --color-accent: #e89b55; /* text-accent do Figma */
+  --color-coral: #f0805f;
+  --color-muted: #b0916a;
+  --color-placeholder: #b39463;
+  --color-success: #3fbf8a; /* Figma #00a66c clareado p/ contraste AA sobre fundo escuro */
+  --color-danger: #ff6b6b; /* Figma #ed1b2e clareado p/ contraste AA sobre fundo escuro */
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --text-2xs: 10px;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 15px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 32px;
+  --text-display: 43px;
+
+  --container-page: 1200px;
+
+  --animate-shimmer: shimmer 1.6s ease-in-out infinite;
+  @keyframes shimmer {
+    0% { background-position: -400px 0; }
+    100% { background-position: 400px 0; }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-ink);
+    color: var(--color-foreground);
+    font-family: var(--font-mono);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    min-height: 100dvh;
+    font-size: var(--text-base);
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--color-primary); color: var(--color-ink); }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  button:not(:disabled), [role="button"]:not([aria-disabled="true"]) { cursor: pointer; }
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: calc(var(--container-page) + 2 * 1rem);
+  margin-inline: auto;
+  padding-inline: 1rem;
+  @media (min-width: 64rem) {
+    max-width: calc(var(--container-page) + 2 * 2rem);
+    padding-inline: 2rem;
+  }
+}
+
+/* Skeleton com shimmer que respeita prefers-reduced-motion (U3) */
+@utility skeleton {
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg, var(--color-surface) 0%, var(--color-surface-raised) 50%, var(--color-surface) 100%);
+  background-size: 800px 100%;
+  animation: var(--animate-shimmer);
+  @media (prefers-reduced-motion: reduce) { animation: none; }
+}

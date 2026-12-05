@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ethereum",
+    "label": "Ethereum",
+    "networkFeeEth": "0.016",
+    "explorer": {
+      "name": "Etherscan",
+      "txUrl": "https://etherscan.io/tx/{hash}"
+    }
+  },
+  {
+    "id": "polygon",
+    "label": "Polygon",
+    "networkFeeEth": "0.002",
+    "explorer": {
+      "name": "Polygonscan",
+      "txUrl": "https://polygonscan.com/tx/{hash}"
+    }
+  },
+  {
+    "id": "solana",
+    "label": "Solana",
+    "networkFeeEth": "0.0004",
+    "explorer": {
+      "name": "Solscan",
+      "txUrl": "https://solscan.io/tx/{hash}"
+    }
+  }
+]
