@@ -2,7 +2,7 @@
 
 Front-end do desafio Jungle Gaming: catálogo com busca e filtros, detalhe, favoritos, carrinho com cupom, checkout com carteira simulada, confirmação em tempo real e área do colecionador — tudo com **backend simulado no navegador** (MSW + Socket.IO), sem nenhum serviço externo.
 
-- **Demo:** _(link do deploy Vercel — a publicar)_
+- **Demo:** https://kurio-nft-marketplace-mu.vercel.app (backend simulado no navegador; painel 🧪 no canto inferior direito)
 - **Arquitetura e decisões:** [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ## Stack
