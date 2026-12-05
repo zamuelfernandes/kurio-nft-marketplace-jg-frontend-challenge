@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import { Facebook, Instagram, Linkedin, Twitter, Youtube } from './brand-icons'
+import { Logo } from './logo'
 import type { FormEvent } from 'react'
 import { Button } from '@/shared/ui/button'
 import { Input } from '@/shared/ui/input'
@@ -41,7 +42,7 @@ export function Footer() {
           </div>
         </div>
         <div className="grid gap-4 bg-surface-dark px-8 py-6 text-sm sm:grid-cols-2 lg:grid-cols-4 lg:items-center">
-          <span className="font-bold tracking-[0.1em]">KURIO</span>
+          <Logo />
           <span className="leading-6">Feito para colecionadores,<br />criadores e cultura</span>
           <span>contato@email.com</span>
           <span>+55 11 4002 8922</span>
