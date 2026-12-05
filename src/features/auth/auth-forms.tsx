@@ -8,6 +8,8 @@ import { Button } from '@/shared/ui/button'
 import { Field } from '@/shared/ui/field'
 import { Input } from '@/shared/ui/input'
 import { outOfScope } from '@/shared/components/out-of-scope'
+import facebookLogo from '@/assets/brands/facebook.svg'
+import googleLogo from '@/assets/brands/google.svg'
 import { useLogin, useRegister } from './api'
 
 export function PasswordInput(props: ComponentProps<'input'>) {
@@ -26,12 +28,15 @@ function FormError({ message }: { message: string | null }) {
   return message ? <p role="alert" className="rounded-sm border border-danger px-3 py-2 text-sm text-danger">{message}</p> : null
 }
 
+// logos oficiais exportados do Figma; texto em tom de destaque e peso normal, como no design
+const social = 'gap-3 font-normal text-accent'
+
 function SocialButtons() {
   return (
     <div className="flex flex-col gap-3">
       <p className="relative text-center text-sm before:absolute before:top-1/2 before:left-0 before:h-px before:w-full before:bg-border"><span className="relative bg-surface px-3">Ou continue com</span></p>
-      <Button type="button" variant="subtle" onClick={outOfScope('O login com Google')}>Continuar com Google</Button>
-      <Button type="button" variant="subtle" onClick={outOfScope('O login com Facebook')}>Continuar com Facebook</Button>
+      <Button type="button" variant="subtle" className={social} onClick={outOfScope('O login com Google')}><img src={googleLogo} alt="" width={20} height={20} /> Continuar com Google</Button>
+      <Button type="button" variant="subtle" className={social} onClick={outOfScope('O login com Facebook')}><img src={facebookLogo} alt="" width={20} height={20} /> Continuar com Facebook</Button>
     </div>
   )
 }
