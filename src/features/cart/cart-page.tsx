@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import { AlertTriangle, ShoppingCart, Trash2 } from 'lucide-react'
+import { useOpenAuth } from '@/features/auth/auth-search'
 import { useSession } from '@/features/auth/session'
 import { RelatedNfts } from '@/features/catalog/nft-detail-page'
 import { Breadcrumb } from '@/shared/components/breadcrumb'
@@ -109,6 +110,7 @@ function CartRow({ item, line, vm }: { item: CartItem; line?: QuoteLine; vm: Car
 }
 
 function CartSummary({ cart, canCheckout, loggedIn }: { cart: Cart; canCheckout: boolean; loggedIn: boolean }) {
+  const openAuth = useOpenAuth()
   return (
     <aside aria-labelledby="summary-title" className="flex flex-col gap-6 lg:sticky lg:top-24 lg:self-start">
       <h2 id="summary-title" className="border-b border-border pb-3 text-lg font-bold">Resumo da carteira</h2>
@@ -116,7 +118,9 @@ function CartSummary({ cart, canCheckout, loggedIn }: { cart: Cart; canCheckout:
       <QuoteSummary totals={cart.quote} />
       <div className="flex flex-col items-center gap-4">
         {canCheckout
-          ? <Button asChild size="lg" className="w-full"><Link to="/checkout">{loggedIn ? 'Conectar e finalizar' : 'Entrar e finalizar'}</Link></Button>
+          ? loggedIn
+            ? <Button asChild size="lg" className="w-full"><Link to="/checkout">Conectar e finalizar</Link></Button>
+            : <Button size="lg" className="w-full" onClick={() => openAuth('login', '/checkout')}>Entrar e finalizar</Button>
           : <Button size="lg" className="w-full" disabled>Ajuste os itens indisponíveis</Button>}
         <Link to="/marketplace" className="text-md text-accent hover:underline">Continuar explorando</Link>
       </div>

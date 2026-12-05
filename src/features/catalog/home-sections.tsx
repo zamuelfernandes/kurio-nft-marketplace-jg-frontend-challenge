@@ -15,7 +15,7 @@ export function Hero() {
   const [index, setIndex] = useState(0)
   const slide = data?.[index]
   return (
-    <section aria-roledescription="carrossel" aria-label="Destaques" className="relative flex flex-col-reverse items-center gap-8 overflow-hidden rounded-xl bg-[radial-gradient(120%_120%_at_0%_0%,rgba(210,138,76,0.18),transparent_60%)] p-6 md:flex-row md:justify-between md:p-10 md:pr-0 lg:min-h-[450px]">
+    <section aria-roledescription="carrossel" aria-label="Destaques" className="relative flex flex-col-reverse items-center gap-8 md:flex-row md:justify-between lg:min-h-[450px]">
       <div className="flex max-w-[600px] flex-col gap-6 md:gap-11">
         <div className="flex flex-col gap-4">
           <p className="text-sm font-bold tracking-wide">Bem-vindo à Kurio</p>
@@ -57,7 +57,7 @@ export function FeaturedBanner() {
   const { data } = useQuery(catalogQueries.featured())
   const nft = data?.[0]
   return (
-    <div className="flex h-[470px] flex-col gap-4 bg-[linear-gradient(180deg,rgba(210,138,76,0.10)_0%,rgba(210,138,76,0.03)_100%)] pt-6">
+    <div className="flex h-[470px] flex-col gap-4 overflow-hidden rounded-b-xl bg-[linear-gradient(180deg,rgba(210,138,76,0.10)_0%,rgba(210,138,76,0.03)_100%)] pt-6">
       <p className="px-4 text-2xl font-bold text-accent">NFT EM DESTAQUE</p>
       <p className="text-center text-lg font-bold">OFERTA LIMITADA</p>
       {nft ? (

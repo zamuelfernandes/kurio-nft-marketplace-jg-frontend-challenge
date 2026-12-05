@@ -2,6 +2,7 @@ import { Link, useNavigate, useRouterState } from '@tanstack/react-router'
 import { Heart, Home, LogIn, LogOut, Search, ShoppingCart, User, Wallet } from 'lucide-react'
 import { useId, useState, type FormEvent } from 'react'
 import { useLogout } from '@/features/auth/api'
+import { useOpenAuth } from '@/features/auth/auth-search'
 import { useSession } from '@/features/auth/session'
 import { useCart } from '@/features/cart/api'
 import { cn } from '@/shared/lib/cn'
@@ -68,6 +69,7 @@ export function Header() {
   const count = useCartCount()
   const pathname = useRouterState({ select: (s) => s.location.pathname })
   const [searchOpen, setSearchOpen] = useState(false)
+  const openAuth = useOpenAuth()
   const marketActive = pathname.startsWith('/nfts') || pathname.startsWith('/cart') || pathname.startsWith('/checkout') || pathname.startsWith('/marketplace')
   return (
     <header className="container-page">
@@ -91,9 +93,7 @@ export function Header() {
             {count > 0 && <span aria-hidden className="absolute -top-2 -right-2 flex h-4 min-w-4 items-center justify-center rounded-full border-2 border-ink bg-primary px-0.5 text-[9px] font-bold text-ink">{count > 99 ? '99+' : count}</span>}
           </Link>
           {session ? <UserMenu /> : (
-            <Button asChild size="sm" className="h-9 rounded-md px-3 text-md">
-              <Link to="/login" search={{ redirect: pathname === '/login' ? undefined : pathname }}><LogIn className="size-5" /> Entrar</Link>
-            </Button>
+            <Button size="sm" className="h-9 rounded-md px-3 text-md" onClick={() => openAuth('login')}><LogIn className="size-5" /> Entrar</Button>
           )}
         </div>
       </div>
@@ -103,19 +103,24 @@ export function Header() {
 
 /** Tab bar fixa do mobile (Figma: Início, Favoritos, botão central, Carrinho, Perfil). */
 export function MobileTabBar() {
+  const session = useSession()
+  const openAuth = useOpenAuth()
   const pathname = useRouterState({ select: (s) => s.location.pathname })
   const count = useCartCount()
   const item = (active: boolean) => cn('flex size-11 flex-col items-center justify-center rounded-full', active ? 'text-primary' : 'text-foreground')
   return (
     <nav aria-label="Navegação inferior" className="fixed inset-x-0 bottom-0 z-40 flex items-center justify-around border-t border-border bg-surface/95 px-4 pt-2 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur md:hidden">
       <Link to="/" className={item(pathname === '/')} aria-label="Início"><Home className="size-6" /></Link>
-      <Link to="/account/favorites" className={item(pathname.startsWith('/account/favorites'))} aria-label="Favoritos"><Heart className="size-6" /></Link>
+      {/* visitante: abre o login por cima da página e segue para o destino depois */}
+      {session ? <Link to="/account/favorites" className={item(pathname.startsWith('/account/favorites'))} aria-label="Favoritos"><Heart className="size-6" /></Link>
+        : <button type="button" className={item(false)} aria-label="Favoritos" onClick={() => openAuth('login', '/account/favorites')}><Heart className="size-6" /></button>}
       <Link to="/marketplace" className="-mt-8 flex size-14 items-center justify-center rounded-full border-4 border-ink bg-primary text-ink shadow-lg" aria-label="Explorar mercado"><Search className="size-6" /></Link>
       <Link to="/cart" className={cn(item(pathname.startsWith('/cart')), 'relative')} aria-label={`Carrinho, ${count} itens`}>
         <ShoppingCart className="size-6" />
         {count > 0 && <span aria-hidden className="absolute top-0 right-0 rounded-full bg-primary px-1 text-[9px] font-bold text-ink">{count}</span>}
       </Link>
-      <Link to="/account/profile" className={item(pathname.startsWith('/account'))} aria-label="Perfil"><User className="size-6" /></Link>
+      {session ? <Link to="/account/profile" className={item(pathname.startsWith('/account'))} aria-label="Perfil"><User className="size-6" /></Link>
+        : <button type="button" className={item(false)} aria-label="Perfil" onClick={() => openAuth('login', '/account/profile')}><User className="size-6" /></button>}
     </nav>
   )
 }

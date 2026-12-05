@@ -85,7 +85,7 @@ Ações do painel: derrubar o socket (reconexão + reconciliação), reenviar o 
 
 ## Testes
 
-`pnpm test:e2e` — 53 testes (Chrome; desktop 1440 px e mobile 390 px), estado isolado por teste (cada contexto começa das fixtures), locale `pt-BR` e fuso `America/Sao_Paulo` fixos. Relatório HTML em `playwright-report/`, traces em falhas.
+`pnpm test:e2e` — 55 testes (Chrome; desktop 1440 px e mobile 390 px), estado isolado por teste (cada contexto começa das fixtures), locale `pt-BR` e fuso `America/Sao_Paulo` fixos. Relatório HTML em `playwright-report/`, traces em falhas.
 
 | Arquivo | Cobre |
 | --- | --- |

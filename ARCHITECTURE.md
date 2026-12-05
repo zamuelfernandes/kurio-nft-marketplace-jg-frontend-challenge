@@ -63,7 +63,8 @@ O token vai na query do handshake; trocar de sessão fecha a conexão e abre out
 ## 3. Sessão
 
 - `sessionStore` (singleton observável) guarda `{ token, expiresAt, user }` em `localStorage` → sobrevive a refresh. *Trade-off*: em produção seria cookie `httpOnly`; aqui não há servidor.
-- Rotas privadas ficam sob `_auth` (`beforeLoad` → `/login?redirect=<rota>`). Após entrar, o usuário volta à rota original.
+- **Login/cadastro é um dialog sobre a página atual**, controlado pela URL da rota raiz: `?auth=login|register&redirect=<rota>` (`features/auth/auth-search.ts`). "Voltar" fecha o dialog e o estado é compartilhável; `/login` e `/register` continuam como atalhos que levam a esse estado.
+- Ações de visitante que exigem conta (Entrar e finalizar, favoritar, abas Favoritos/Perfil do mobile) abrem o dialog **na própria página** e seguem para o destino após entrar. Acesso direto a uma rota privada (`_auth`, `beforeLoad`) leva ao início com o dialog aberto e `redirect` para a rota original.
 - **Expiração** (`SESSION_EXPIRED` em qualquer chamada): o interceptor limpa a sessão com motivo `expired`; o `SessionExpiredDialog` abre o login **por cima da tela atual** — nada é desmontado (formulários, filtros e carrinho continuam).
 - **Logout**: limpa sessão, `queryClient.clear()` e reconecta o socket como visitante.
 - **Isolamento**: toda chave de cache privada contém o `userId` (`['private', userId, …]`) e o login remove `['private']` antes de gravar a nova sessão → outro usuário nunca vê dados do anterior.
@@ -135,6 +136,7 @@ O token vai na query do handshake; trocar de sessão fecha a conexão e abre out
 | Formato numérico/data (D2) | `Intl` com o idioma do navegador (fallback pt-BR): `1,19 ETH`, `5 de dez. de 2026`. Testes fixam pt-BR/America/Sao_Paulo |
 | Contraste | `success`/`danger` do Figma clareados para AA sobre fundo escuro |
 | Ícones | `lucide-react` (o Figma usa Iconly); logos de redes sociais com traços do Feather (MIT) |
+| Login/cadastro | dialog sobre a página atual (Figma: tela própria) — o usuário não perde o contexto |
 | Confirmação de pedido | página com URL própria (Figma: modal sobre página vazia) — sobrevive a refresh e pode ser compartilhada |
 | Pagamento | o formulário longo do Figma (endereço, ENS, código de indicação…) foi dividido: dados de carteira vivem em **Conta › Carteiras**; o checkout escolhe uma carteira cadastrada e o app da carteira |
 | Abas do catálogo | visual de abas, semântica de filtro (botões `aria-pressed`) — o conteúdo é a mesma grade |

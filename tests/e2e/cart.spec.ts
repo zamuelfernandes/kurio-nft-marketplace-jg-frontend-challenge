@@ -77,9 +77,22 @@ test.describe('E2E-4 favoritos', () => {
     await expect(page.getByRole('button', { name: 'Favoritar', exact: true })).toHaveAttribute('aria-pressed', 'false')
   })
 
-  test('visitante que tenta favoritar vai para o login', async ({ page }) => {
+  test('visitante que tenta favoritar vê o login por cima do detalhe', async ({ page }) => {
     await open(page, '/nfts/emerald-ape-042')
     await page.getByRole('button', { name: 'Favoritar', exact: true }).click()
-    await expect(page).toHaveURL(/\/login\?redirect=%2Fnfts%2Femerald-ape-042/)
+    await expect(page.getByRole('dialog', { name: 'Entrar na Kurio' })).toBeVisible()
+    await expect(page).toHaveURL(/\/nfts\/emerald-ape-042/)
+  })
+
+  test('visitante no carrinho: "Entrar e finalizar" abre login e segue para o pagamento', async ({ page }) => {
+    await open(page, '/')
+    await addToCart(page, [{ nftId: EMERALD }])
+    await open(page, '/cart')
+    await page.getByRole('button', { name: 'Entrar e finalizar' }).click()
+    const dialog = page.getByRole('dialog', { name: 'Entrar na Kurio' })
+    await dialog.getByLabel('E-mail', { exact: true }).fill('nova@kurio.test')
+    await dialog.getByLabel('Senha', { exact: true }).fill('Kurio#2026')
+    await dialog.getByRole('button', { name: 'Entrar', exact: true }).click()
+    await expect(page).toHaveURL(/\/checkout/)
   })
 })

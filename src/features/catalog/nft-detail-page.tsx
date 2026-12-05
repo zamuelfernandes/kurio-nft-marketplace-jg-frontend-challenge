@@ -3,6 +3,7 @@ import { Link, useNavigate } from '@tanstack/react-router'
 import { Heart, Mail, Search } from 'lucide-react'
 import { Linkedin, Twitter } from '@/shared/components/brand-icons'
 import { useState } from 'react'
+import { useOpenAuth } from '@/features/auth/auth-search'
 import { useSession } from '@/features/auth/session'
 import { useAddToCart } from '@/features/cart/api'
 import { useIsFavorite, useToggleFavorite } from '@/features/favorites/api'
@@ -25,6 +26,7 @@ import { catalogQueries } from './api'
 /** ViewModel do detalhe (≈ ChangeNotifier): seleção de edição/quantidade e ações. */
 function useNftDetailViewModel(nft: NftDetail) {
   const navigate = useNavigate()
+  const openAuth = useOpenAuth()
   const session = useSession()
   const firstAvailable = nft.editions.find((e) => e.available > 0) ?? null
   const [editionId, setEditionId] = useState(firstAvailable?.id ?? null)
@@ -43,7 +45,7 @@ function useNftDetailViewModel(nft: NftDetail) {
     setQuantity,
     buy: () => edition && add.mutate({ nftId: nft.id, editionId: edition.id, quantity }, { onSuccess: () => void navigate({ to: '/cart' }) }),
     toggleFavorite: () => {
-      if (!session) return void navigate({ to: '/login', search: { redirect: `/nfts/${nft.slug}` } })
+      if (!session) return openAuth('login') // login por cima do detalhe; depois é só favoritar
       toggle.mutate({ nft, favorite: !favorite })
     },
   }
@@ -71,7 +73,7 @@ function Gallery({ nft }: { nft: NftDetail }) {
   const [current, setCurrent] = useState(0)
   const image = nft.gallery[current] ?? nft.image
   return (
-    <div className="flex flex-col-reverse gap-4 sm:flex-row sm:gap-7">
+    <div className="flex flex-col-reverse gap-4 self-start sm:flex-row sm:gap-7">
       <div className="flex gap-3 sm:flex-col sm:gap-4" role="group" aria-label="Miniaturas">
         {nft.gallery.map((img, i) => (
           <button key={i} type="button" onClick={() => setCurrent(i)} aria-label={`Ver imagem ${i + 1}`} aria-current={i === current}
@@ -80,8 +82,9 @@ function Gallery({ nft }: { nft: NftDetail }) {
           </button>
         ))}
       </div>
-      <div className="relative flex-1 bg-surface p-5">
-        <img src={image.full} srcSet={`${image.card} 480w, ${image.full} 960w`} sizes="(min-width: 1024px) 404px, 90vw" width={960} height={960} alt={image.alt} fetchPriority="high" className="aspect-square w-full rounded-[15px] object-cover" />
+      {/* card com a altura da coluna de miniaturas (4×100 + 3×16 px) e a foto centralizada */}
+      <div className="relative flex flex-1 items-center justify-center bg-surface p-5 sm:h-[448px]">
+        <img src={image.full} srcSet={`${image.card} 480w, ${image.full} 960w`} sizes="(min-width: 1024px) 404px, 90vw" width={960} height={960} alt={image.alt} fetchPriority="high" className="aspect-square w-full max-w-full rounded-[15px] object-cover sm:h-full sm:w-auto" />
         <Dialog>
           <DialogTrigger className="absolute top-5 right-5 flex size-8 items-center justify-center rounded-full bg-ink/90 text-foreground hover:text-accent" aria-label="Ampliar imagem"><Search className="size-5" /></DialogTrigger>
           <DialogContent title={nft.name} hideTitle className="max-w-3xl border-b-0 p-3 sm:p-3">
